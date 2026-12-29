@@ -1,5 +1,9 @@
 # Marginalia
 
+![Marginalia: select a passage, ask about it and save the answer into the PDF](demo.gif)
+
+*A drawing that shows how it works, not a screen recording.*
+
 Marginalia is a small macOS menu bar app for reading PDFs. Select a passage in your PDF reader, ask a question about it, and save the answer into the PDF as a comment.
 
 ## What it does
