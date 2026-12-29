@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
+	<key>NSDesktopFolderUsageDescription</key>
+	<string>Marginalia looks here for the PDF you are reading so it can add your notes to it.</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>Marginalia looks here for the PDF you are reading so it can add your notes to it.</string>
+	<key>NSDownloadsFolderUsageDescription</key>
+	<string>Marginalia looks here for the PDF you are reading so it can add your notes to it.</string>
+	<key>NSServices</key>
+	<array>
+		<dict>
+			<key>NSMenuItem</key>
+			<dict>
+				<key>default</key>
+				<string>Ask Marginalia</string>
+			</dict>
+			<key>NSMessage</key>
+			<string>askMarginalia</string>
+			<key>NSPortName</key>
+			<string>Marginalia</string>
+			<key>NSRequiredContext</key>
+			<dict>
+				<key>NSApplicationIdentifier</key>
+				<array>
+					<string>com.readdle.PDFExpert-Mac</string>
+					<string>com.bilingify.readest</string>
+					<string>com.apple.Preview</string>
+					<string>net.sourceforge.skim-app.skim</string>
+					<string>com.adobe.Acrobat.Pro</string>
+				</array>
+			</dict>
+			<key>NSSendTypes</key>
+			<array>
+				<string>NSStringPboardType</string>
+				<string>public.utf8-plain-text</string>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>
